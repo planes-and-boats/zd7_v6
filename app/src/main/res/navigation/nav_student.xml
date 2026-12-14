@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_student"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.college.ui.home.HomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/studentProfileFragment"
+        android:name="com.example.college.ui.student.StudentProfileFragment"
+        android:label="@string/profile_title" />
+
+    <fragment
+        android:id="@+id/studentGroupFragment"
+        android:name="com.example.college.ui.student.StudentGroupFragment"
+        android:label="@string/profile_my_group">
+        <action android:id="@+id/action_student_group_to_detail" app:destination="@id/studentDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentTeachersFragment"
+        android:name="com.example.college.ui.student.StudentTeachersFragment"
+        android:label="@string/profile_my_teachers">
+        <action android:id="@+id/action_student_teachers_to_detail" app:destination="@id/teacherDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentDetailFragment"
+        android:name="com.example.college.ui.admin.StudentDetailFragment"
+        android:label="@string/profile_title" />
+
+    <fragment
+        android:id="@+id/teacherDetailFragment"
+        android:name="com.example.college.ui.admin.TeacherDetailFragment"
+        android:label="@string/profile_title" />
+</navigation>

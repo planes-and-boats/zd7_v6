@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_teacher"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.college.ui.home.HomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/teacherProfileFragment"
+        android:name="com.example.college.ui.teacher.TeacherProfileFragment"
+        android:label="@string/profile_title" />
+
+    <fragment
+        android:id="@+id/teacherStudentsFragment"
+        android:name="com.example.college.ui.teacher.TeacherStudentsFragment"
+        android:label="@string/profile_my_students">
+        <action android:id="@+id/action_teacher_students_to_detail" app:destination="@id/studentDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/teacherSpecialtiesFragment"
+        android:name="com.example.college.ui.teacher.TeacherSpecialtiesFragment"
+        android:label="@string/menu_specialties" />
+
+    <fragment
+        android:id="@+id/studentDetailFragment"
+        android:name="com.example.college.ui.admin.StudentDetailFragment"
+        android:label="@string/profile_title" />
+</navigation>

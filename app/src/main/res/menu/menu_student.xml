@@ -1,0 +1,17 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:title="@string/home"
+        android:icon="@drawable/ic_home" />
+    <item
+        android:id="@+id/studentProfileFragment"
+        android:title="@string/profile_title"
+        android:icon="@drawable/ic_profile_placeholder" />
+    <item
+        android:id="@+id/studentGroupFragment"
+        android:title="@string/profile_my_group"
+        android:icon="@drawable/ic_students" />
+    <item android:id="@+id/studentTeachersFragment"
+        android:title="@string/profile_my_teachers"
+        android:icon="@drawable/ic_teachers" />
+</menu>

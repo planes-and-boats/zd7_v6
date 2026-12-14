@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/authFragment">
+
+    <fragment
+        android:id="@+id/authFragment"
+        android:name="com.example.college.ui.auth.AuthFragment"
+        android:label="@string/auth_title"
+        tools:layout="@layout/fragment_auth">
+        <action
+            android:id="@+id/action_auth_to_admin"
+            app:destination="@id/adminMainFragment" />
+        <action
+            android:id="@+id/action_auth_to_student"
+            app:destination="@id/studentMainFragment" />
+        <action
+            android:id="@+id/action_auth_to_teacher"
+            app:destination="@id/teacherMainFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/adminMainFragment"
+        android:name="com.example.college.ui.admin.AdminMainFragment"
+        android:label="Admin" />
+    <fragment
+        android:id="@+id/studentMainFragment"
+        android:name="com.example.college.ui.student.StudentMainFragment"
+        android:label="Student" />
+    <fragment
+        android:id="@+id/teacherMainFragment"
+        android:name="com.example.college.ui.teacher.TeacherMainFragment"
+        android:label="Teacher" />
+</navigation>

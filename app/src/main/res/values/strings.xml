@@ -1,0 +1,120 @@
+<resources>
+    <string name="app_name">Колледж</string>
+
+    <!-- Общие -->
+    <string name="btn_back">Назад</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="btn_edit">Редактировать</string>
+    <string name="btn_add">Добавить</string>
+    <string name="search_hint">Поиск по ФИО...</string>
+    <string name="loading">Загрузка...</string>
+    <string name="error_empty_fields">Заполните все обязательные поля</string>
+    <string name="home">Главная</string>
+
+    <!-- Авторизация -->
+    <string name="auth_title">Вход в систему</string>
+    <string name="auth_subtitle">Выберите роль для продолжения</string>
+    <string name="role_admin">Приемная комиссия</string>
+    <string name="role_teacher">Преподаватель</string>
+    <string name="role_student">Студент</string>
+    <string name="auth_email_hint">Электронная почта</string>
+    <string name="auth_password_hint">Пароль</string>
+    <string name="auth_login_btn">Войти</string>
+    <string name="auth_success">Успешный вход: %1$s</string>
+    <string name="auth_error_invalid_role">Неверный логин или пароль</string>
+
+    <!-- Главный экран -->
+    <string name="home_title_admin">Панель комиссии</string>
+    <string name="home_title_teacher">Панель преподавателя</string>
+    <string name="home_title_student">Панель студента</string>
+
+    <string name="home_desc_admin">Управление студентами, преподавателями и специальностями. Добавляйте, редактируйте и удаляйте записи.</string>
+    <string name="home_desc_teacher">Просмотр ваших студентов и специальностей. Проверьте свою нагрузку и наличие премии.</string>
+    <string name="home_desc_student">Просмотр вашего профиля, списка одногруппников и преподавателей, которые ведут ваши специальности.</string>
+
+    <string name="home_welcome_subtitle">Используйте нижнее меню для навигации.</string>
+
+    <!-- Меню Админа -->
+    <string name="menu_students">Студенты</string>
+    <string name="menu_teachers">Преподаватели</string>
+    <string name="menu_specialties">Специальности</string>
+
+    <!-- Студенты -->
+    <string name="student_group">Группа</string>
+    <string name="student_ticket">Зачетная книжка</string>
+    <string name="student_budget">Бюджет</string>
+    <string name="student_paid">Платно</string>
+    <string name="student_group_info">Группа: %1$s | Курс: %2$d</string>
+
+    <!-- Детали Студента -->
+    <string name="detail_group">Группа: %1$s | Курс: %2$d</string>
+    <string name="detail_ticket">Зачетная книжка: %1$s</string>
+    <string name="detail_birth_date">Дата рождения: %1$s</string>
+    <string name="detail_budget">Бюджет: %1$s</string>
+    <string name="detail_yes">Да</string>
+    <string name="detail_no">Нет</string>
+
+    <!-- Преподаватели -->
+    <string name="teacher_hours">Нагрузка</string>
+    <string name="teacher_premium">Премия</string>
+
+    <!-- Формы -->
+    <string name="form_add_student">Добавление студента</string>
+    <string name="form_edit_student">Редактирование студента</string>
+    <string name="form_add_teacher">Добавление преподавателя</string>
+    <string name="form_edit_teacher">Редактирование преподавателя</string>
+    <string name="form_full_name">ФИО</string>
+    <string name="form_photo_url">Ссылка на фото</string>
+    <string name="form_birth_date">Дата рождения</string>
+    <string name="form_course">Курс</string>
+    <string name="form_group">Группа</string>
+    <string name="form_ticket">Номер зачетки</string>
+    <string name="form_is_budget">Обучение на бюджете</string>
+    <string name="form_success_added">Запись успешно добавлена</string>
+    <string name="form_success_updated">Данные обновлены</string>
+    <string name="form_success_deleted">Запись удалена</string>
+
+    <!-- Профили -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_my_group">Моя группа</string>
+    <string name="profile_my_teachers">Мои преподаватели</string>
+    <string name="profile_my_students">Мои студенты</string>
+    <string name="profile_my_specialties">Мои специальности</string>
+    <string name="specialty_code_info">Код: %1$s</string>
+
+    <!-- Ошибки / Пустые состояния -->
+    <string name="btn_generate_photo">Сгенерировать фото</string>
+    <string name="api_error">Ошибка загрузки фото</string>
+    <string name="empty_list">Список пуст</string>
+    <string name="confirm_delete_title">Подтверждение удаления</string>
+    <string name="confirm_delete_message">Вы уверены, что хотите удалить эту запись? Действие необратимо.</string>
+
+    <!-- Главная карусель -->
+    <string name="home_welcome_title">Добро пожаловать!</string>
+
+    <!-- Админ -->
+    <string name="home_admin_title1">Панель управления</string>
+    <string name="home_admin_text1">Добро пожаловать в систему. Управляйте студентами, преподавателями и специальностями.</string>
+    <string name="home_admin_title2">Контроль данных</string>
+    <string name="home_admin_text2">Добавляйте, редактируйте и удаляйте записи. Следите за актуальностью информации.</string>
+    <string name="home_admin_title3">Аналитика</string>
+    <string name="home_admin_text3">Проверяйте количество студентов на специальностях и нагрузку преподавателей.</string>
+
+    <!-- Преподаватель -->
+    <string name="home_teacher_title1">Панель преподавателя</string>
+    <string name="home_teacher_text1">Добро пожаловать. Ваши студенты и специальности ждут вас.</string>
+    <string name="home_teacher_title2">Мои студенты</string>
+    <string name="home_teacher_text2">Просматривайте список студентов, которых вы ведете, и их группы.</string>
+    <string name="home_teacher_title3">Моя нагрузка</string>
+    <string name="home_teacher_text3">Следите за количеством часов. При нагрузке более 1440 часов начисляется премия.</string>
+
+    <!-- Студент -->
+    <string name="home_student_title1">Панель студента</string>
+    <string name="home_student_text1">Добро пожаловать. Ваша группа и преподаватели всегда под рукой.</string>
+    <string name="home_student_title2">Мои преподаватели</string>
+    <string name="home_student_text2">Узнайте, кто ведет ваши специальности и какие у них часы нагрузки.</string>
+    <string name="home_student_title3">Моя группа</string>
+    <string name="home_student_text3">Смотрите список одногруппников и их контактные данные.</string>
+</resources>
